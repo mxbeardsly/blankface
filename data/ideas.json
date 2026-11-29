@@ -1,11 +1,6 @@
 {
   "n2": [
     {
-      "topic": "'References available upon request' is wasting a line of your resume: what to use that space for",
-      "format": "Bad Advice, Better Script",
-      "why_it_hooks": "A short, specific, easily checked tip that viewers can act on in one minute. The verdict is bin, with a list of what to use the space for instead, including a skills line, a link, and targeted keywords drawn from the job posting."
-    },
-    {
       "topic": "Rewrite It Live: a Slack message that just says 'Hey, got a minute?'",
       "format": "Rewrite It Live",
       "why_it_hooks": "It is relatable and a little funny. The video rewrites it into a message that states the topic, the urgency and the time needed, so the other person can reply asynchronously. It also shows when a quick call is still the better option."
@@ -32,11 +27,6 @@
     }
   ],
   "n1": [
-    {
-      "topic": "Rainy-day Vancouver that beats the sunny-day plan: Granville Island Public Market, the Museum of Anthropology at UBC, and covered transit links, with walking times between stops",
-      "format": "Rain, crowds and bad-day backups",
-      "why_it_hooks": "Vancouver's rain is well known, and most visitors arrive with no plan B. Framing the wet plan as the better plan fits the channel's core promise."
-    },
     {
       "topic": "Melbourne or Sydney for a first 4-day Australia city break? A simple framework: weather by month, walkability, food vs landmarks, and cost of getting around, ending in a clear pick by traveller type",
       "format": "Trip-planning decision framework",
