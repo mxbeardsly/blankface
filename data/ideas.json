@@ -1,11 +1,6 @@
 {
   "n2": [
     {
-      "topic": "Rewrite It Live: a Slack message that just says 'Hey, got a minute?'",
-      "format": "Rewrite It Live",
-      "why_it_hooks": "It is relatable and a little funny. The video rewrites it into a message that states the topic, the urgency and the time needed, so the other person can reply asynchronously. It also shows when a quick call is still the better option."
-    },
-    {
       "topic": "What happens if you ask for a promotion outside the review cycle",
       "format": "What Happens If You...",
       "why_it_hooks": "People assume they have to wait until review season. The video covers the best case, worst case and most likely case, explains why asking for a 'path conversation' gets more traction than asking for a title, and gives the opening script and a one-page evidence list."
