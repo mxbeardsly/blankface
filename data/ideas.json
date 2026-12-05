@@ -1,11 +1,6 @@
 {
   "n2": [
     {
-      "topic": "Bad Advice, Better Script: 'Always send a thank-you email within 24 hours' - verdict: tweak. Keep the speed, but add one specific detail from the interview and one line that answers a worry they raised, with a 4-sentence template",
-      "format": "Bad Advice, Better Script",
-      "why_it_hooks": "Nearly every interviewee has been told to send a thank-you note, but almost nobody is told what makes one useful. The 'answer their worry' angle is new and gives people something to do today."
-    },
-    {
       "topic": "Rewrite It Live: the Slack message that says 'Hey, quick question?' and then waits for a reply, rewritten so the person can answer without a call",
       "format": "Rewrite It Live",
       "why_it_hooks": "Almost everyone has sent or received the 'Hey' message and felt the annoyance. Showing the one-message version with context, the ask and a deadline is instantly useful and easy to copy."
@@ -62,11 +57,6 @@
     }
   ],
   "n1": [
-    {
-      "topic": "48 hours in Quebec City in January: a cold-weather plan with indoor warm-up stops every 60-90 minutes, a realistic daylight schedule, and a list of outdoor things we deliberately left out",
-      "format": "Hours in Place, One Constraint",
-      "why_it_hooks": "Winter city breaks scare people off. Building the schedule around warm-up stops makes the cold feel manageable, and the topic is seasonal and specific."
-    },
     {
       "topic": "What happens if you turn up in Edinburgh in August without booking a bed: Fringe-season price spikes, the options that remain, how far out you end up, and what the commute does to your trip",
       "format": "What Happens If",
