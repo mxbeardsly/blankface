@@ -1,11 +1,6 @@
 {
   "n2": [
     {
-      "topic": "Rewrite It Live: the Slack message that says 'Hey, quick question?' and then waits for a reply, rewritten so the person can answer without a call",
-      "format": "Rewrite It Live",
-      "why_it_hooks": "Almost everyone has sent or received the 'Hey' message and felt the annoyance. Showing the one-message version with context, the ask and a deadline is instantly useful and easy to copy."
-    },
-    {
       "topic": "What Happens If You Ask for a Four-Day Week in Your Current Job (best, worst and most likely outcome, plus the script that frames it as a trial with measurable outputs)",
       "format": "What Happens If You...",
       "why_it_hooks": "The four-day week is a topic people are curious about, and most don't know how to raise it without sounding like they want to do less. The trial framing with measurable outputs is a concrete way in."
@@ -58,14 +53,69 @@
   ],
   "n1": [
     {
-      "topic": "What happens if you turn up in Edinburgh in August without booking a bed: Fringe-season price spikes, the options that remain, how far out you end up, and what the commute does to your trip",
-      "format": "What Happens If",
-      "why_it_hooks": "It builds on the Edinburgh topic that already worked, but changes the angle from weather to timing. It shows a booking-window mistake with concrete outcomes in cost and stress."
-    },
-    {
       "topic": "What to skip in San Francisco and what to do instead: Fisherman's Wharf, Pier 39, a last-minute Alcatraz plan, driving down Lombard Street, and a Golden Gate Bridge walk in morning fog. Verdicts include when to book ahead.",
       "format": "Skip It / Swap It",
       "why_it_hooks": "Alcatraz tickets are known to sell out in advance, so 'do it, but only if you book early' is a surprising and useful verdict. Fog on the bridge is a real issue that is rarely planned for."
+    },
+    {
+      "topic": "Skip It / Swap It: Lisbon. Tram 28, Pink Street at night, the Pastéis de Belém queue, Time Out Market and the busiest miradouros. Each gets a verdict and a quieter swap, such as a different tram line or a viewpoint outside the peak hours.",
+      "format": "Skip It / Swap It",
+      "why_it_hooks": "Tram 28 is on every Lisbon list, and many visitors end up standing in a packed carriage. Viewers get a clear do, skip or do-differently call on things they've already bookmarked."
+    },
+    {
+      "topic": "48 hours in Washington DC built around the free Smithsonian museums: which two to pick, which need timed-entry passes, and how to fit in the National Mall without walking its full length twice.",
+      "format": "Hours in Place, One Constraint",
+      "why_it_hooks": "The museums are free, but some popular ones need timed passes, and the Mall is longer than people expect. A stop-by-stop plan with walking times and a 'we deliberately left out' list turns a free-entry fact into a usable itinerary."
+    },
+    {
+      "topic": "What happens if you rent a car for a San Francisco city break: parking costs, the risk of break-ins when luggage is left visible, hills, and what a Muni pass plus the occasional rideshare costs instead.",
+      "format": "What Happens If",
+      "why_it_hooks": "Most people assume a car means freedom. The video compares real time, cost and stress for a 3-day trip and says plainly when a car does make sense, such as a day out to Muir Woods."
+    },
+    {
+      "topic": "Toronto Pearson to downtown: UP Express vs TTC bus and subway vs rideshare. Compared on time, price, luggage and whether your hotel is near Union Station or somewhere else.",
+      "format": "Hours in Place, One Constraint",
+      "why_it_hooks": "The airport train is quick, but it only helps if it ends near your hotel. A decision table based on the traveller's destination makes it useful instead of generic."
+    },
+    {
+      "topic": "Alcatraz sells out ahead of time. What to do if you didn't book: why you should only buy from the official ferry operator, and three Plan Bs with real views and history (Angel Island, Fort Point under the Golden Gate Bridge, the Presidio).",
+      "format": "What Happens If",
+      "why_it_hooks": "It names a real booking-window trap and a scam risk, and then gives a backup plan that is good enough to be Plan A."
+    },
+    {
+      "topic": "The Boston Freedom Trail, done in half a day: which 6 of the 16 sites are worth going inside, where to walk past instead, and where to stop for lunch in the North End.",
+      "format": "Skip It / Swap It",
+      "why_it_hooks": "The trail is about 2.5 miles with 16 sites, and many people try to see them all. Telling viewers which to skip and why makes the day lighter and more enjoyable."
+    },
+    {
+      "topic": "A rainy day in Sydney that works as Plan A: the Art Gallery of NSW (free general entry), the Museum of Contemporary Art, the Queen Victoria Building and a long lunch in The Rocks. Includes a note on when the ferries run worse in bad weather.",
+      "format": "Constraint-first itinerary (rain)",
+      "why_it_hooks": "Sydney is sold as a sun-and-harbour city, so a rain plan is useful and rarely covered. It also fits a format that has already worked for the channel."
+    },
+    {
+      "topic": "Lake District, Cotswolds or Peak District for a car-free long weekend: a three-question framework based on train access, local buses and walkability from the station, ending with a pick for each type of traveller.",
+      "format": "Trip-planning decision framework",
+      "why_it_hooks": "Many visitors from overseas don't want to drive on the left, so the question is practical. The Lake District has a rail link to Windermere, while much of the Cotswolds is hard to reach without a car, and the video shows how that plays out."
+    },
+    {
+      "topic": "What happens if you plan to drive to Moraine Lake in Banff: personal vehicles are not allowed, so the video covers the shuttle and tour options, what the booking looks like, and alternatives if you miss out.",
+      "format": "What Happens If",
+      "why_it_hooks": "A photo spot that appears in every itinerary has access rules that catch people out. Viewers learn to check the current rules before building a day around it."
+    },
+    {
+      "topic": "What happens if you do the Great Ocean Road and the Twelve Apostles as a day trip from Melbourne: the real hours in the car versus at the lookouts, and when an overnight in Apollo Bay or Port Campbell is worth the cost.",
+      "format": "What Happens If",
+      "why_it_hooks": "The 'day trip' label hides a very long day. A timeline of drive time versus viewing time shows the trade-off in hours."
+    },
+    {
+      "topic": "Skip It / Swap It: London. The Changing of the Guard at Buckingham Palace, Oxford Street, the London Eye, Piccadilly Circus at night and Borough Market on a Saturday lunchtime. Swaps include the Horse Guards daily ceremony and quieter market days.",
+      "format": "Skip It / Swap It",
+      "why_it_hooks": "Each verdict is based on crowds and time cost rather than on whether the place is good. Viewers see where an hour is wasted and what to do with it instead."
+    },
+    {
+      "topic": "72 hours in Hobart at a slow pace, with no more than two anchors a day: MONA by ferry, Salamanca Market on Saturday, a Mount Wellington drive with a weather check, and a long seafood lunch on the waterfront.",
+      "format": "Hours in Place, One Constraint",
+      "why_it_hooks": "It's a less-covered city, and a two-anchor rule shows what slow pacing looks like in practice, with the weather-dependent mountain stop planned as a flexible slot."
     }
   ]
 }
