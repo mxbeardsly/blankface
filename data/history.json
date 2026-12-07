@@ -166,5 +166,29 @@
     "title": "Where to Stay in Melbourne: What the Free Tram Zone Changes",
     "at": "2026-11-27T21:30:30.657909+00:00",
     "status": "expired"
+  },
+  {
+    "niche": "n1",
+    "topic": "What to skip in San Francisco and what to do instead: Fisherman's Wharf, Pier 39, a last-minute Alcatraz plan, driving down Lombard Street, and a Golden Gate Bridge walk in morning fog. Verdicts include when to book ahead.",
+    "title": "What to skip in San Francisco and what to do instead: Fisherman's Wharf, Pier 39, a last-minute Alcatraz plan, driving down Lombard Street, and a Golden Gate Bridge walk in morning fog. Verdicts include when to book ahead.",
+    "status": "checker_rejected",
+    "reason": "Expecting ',' delimiter: line 1 column 4869 (char 4868)",
+    "at": "2026-12-07T23:16:55.653376+00:00"
+  },
+  {
+    "niche": "n1",
+    "topic": "Skip It / Swap It: Lisbon. Tram 28, Pink Street at night, the Pastéis de Belém queue, Time Out Market and the busiest miradouros. Each gets a verdict and a quieter swap, such as a different tram line or a viewpoint outside the peak hours.",
+    "title": "Skip It / Swap It: Lisbon. Tram 28, Pink Street at night, the Pastéis de Belém queue, Time Out Market and the busiest miradouros. Each gets a verdict and a quieter swap, such as a different tram line or a viewpoint outside the peak hours.",
+    "status": "checker_rejected",
+    "reason": "Expecting value: line 1 column 1 (char 0)",
+    "at": "2026-12-07T23:18:41.149564+00:00"
+  },
+  {
+    "niche": "n1",
+    "topic": "48 hours in Washington DC built around the free Smithsonian museums: which two to pick, which need timed-entry passes, and how to fit in the National Mall without walking its full length twice.",
+    "title": "48 hours in Washington DC built around the free Smithsonian museums: which two to pick, which need timed-entry passes, and how to fit in the National Mall without walking its full length twice.",
+    "status": "checker_rejected",
+    "reason": "Expecting ',' delimiter: line 1 column 4542 (char 4541)",
+    "at": "2026-12-07T23:20:23.591390+00:00"
   }
 ]
