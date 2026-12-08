@@ -1,11 +1,6 @@
 {
   "n2": [
     {
-      "topic": "Bad Advice, Better Script: 'Don't badmouth your previous employer' - verdict: keep, but here's the exact wording for explaining why you left a bad job or a bad manager without sounding bitter",
-      "format": "Bad Advice, Better Script",
-      "why_it_hooks": "The advice is correct, but it leaves people stuck on what to say instead. A video that agrees with the common advice and then supplies the missing script is a mild surprise."
-    },
-    {
       "topic": "Rewrite It Live: a resume summary full of 'results-driven team player with excellent communication skills' rewritten into three lines that name your role, your strongest proof and the job you're targeting",
       "format": "Rewrite It Live",
       "why_it_hooks": "Nearly every resume has a summary like this, and people can see their own in it. A before/after makes the fix visible, and it links to the skim-reading theme without repeating the earlier bullet video."
@@ -47,11 +42,6 @@
     }
   ],
   "n1": [
-    {
-      "topic": "Toronto Pearson to downtown: UP Express vs TTC bus and subway vs rideshare. Compared on time, price, luggage and whether your hotel is near Union Station or somewhere else.",
-      "format": "Hours in Place, One Constraint",
-      "why_it_hooks": "The airport train is quick, but it only helps if it ends near your hotel. A decision table based on the traveller's destination makes it useful instead of generic."
-    },
     {
       "topic": "Alcatraz sells out ahead of time. What to do if you didn't book: why you should only buy from the official ferry operator, and three Plan Bs with real views and history (Angel Island, Fort Point under the Golden Gate Bridge, the Presidio).",
       "format": "What Happens If",
