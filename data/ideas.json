@@ -1,11 +1,6 @@
 {
   "n2": [
     {
-      "topic": "What Happens If You Say 'I Can't Take That On Right Now' to your manager without offering a reason, and the better script that names what you'd drop to fit it in",
-      "format": "What Happens If You...",
-      "why_it_hooks": "Saying no at work feels risky, so people want to know the real outcomes. The 'what would you like me to deprioritise' script is a specific, practical alternative to a flat refusal."
-    },
-    {
       "topic": "Bad Advice, Better Script: 'Disagree and commit' - when it's fair to say it, and the exact wording for disagreeing with a senior colleague in a meeting without it sounding like a challenge",
       "format": "Bad Advice, Better Script",
       "why_it_hooks": "Disagreeing with someone senior is a common fear in the meetings pillar. Offering word-for-word phrasing (a question first, then your concern, then a proposal) turns a vague fear into a repeatable move."
@@ -37,11 +32,6 @@
     }
   ],
   "n1": [
-    {
-      "topic": "The Boston Freedom Trail, done in half a day: which 6 of the 16 sites are worth going inside, where to walk past instead, and where to stop for lunch in the North End.",
-      "format": "Skip It / Swap It",
-      "why_it_hooks": "The trail is about 2.5 miles with 16 sites, and many people try to see them all. Telling viewers which to skip and why makes the day lighter and more enjoyable."
-    },
     {
       "topic": "A rainy day in Sydney that works as Plan A: the Art Gallery of NSW (free general entry), the Museum of Contemporary Art, the Queen Victoria Building and a long lunch in The Rocks. Includes a note on when the ferries run worse in bad weather.",
       "format": "Constraint-first itinerary (rain)",
