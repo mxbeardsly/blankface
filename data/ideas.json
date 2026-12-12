@@ -1,11 +1,6 @@
 {
   "n2": [
     {
-      "topic": "Bad Advice, Better Script: 'Disagree and commit' - when it's fair to say it, and the exact wording for disagreeing with a senior colleague in a meeting without it sounding like a challenge",
-      "format": "Bad Advice, Better Script",
-      "why_it_hooks": "Disagreeing with someone senior is a common fear in the meetings pillar. Offering word-for-word phrasing (a question first, then your concern, then a proposal) turns a vague fear into a repeatable move."
-    },
-    {
       "topic": "Rewrite It Live: the status update that says 'Still working on the report' rewritten as a three-part update (done, next, blocker) that makes your manager's job easier",
       "format": "Rewrite It Live",
       "why_it_hooks": "Status updates are something everyone writes weekly and almost nobody is trained to write. The fix is small and visibly improves how competent you look."
@@ -32,11 +27,6 @@
     }
   ],
   "n1": [
-    {
-      "topic": "A rainy day in Sydney that works as Plan A: the Art Gallery of NSW (free general entry), the Museum of Contemporary Art, the Queen Victoria Building and a long lunch in The Rocks. Includes a note on when the ferries run worse in bad weather.",
-      "format": "Constraint-first itinerary (rain)",
-      "why_it_hooks": "Sydney is sold as a sun-and-harbour city, so a rain plan is useful and rarely covered. It also fits a format that has already worked for the channel."
-    },
     {
       "topic": "Lake District, Cotswolds or Peak District for a car-free long weekend: a three-question framework based on train access, local buses and walkability from the station, ending with a pick for each type of traveller.",
       "format": "Trip-planning decision framework",
