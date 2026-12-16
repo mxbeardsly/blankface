@@ -1,11 +1,6 @@
 {
   "n2": [
     {
-      "topic": "Bad Advice, Better Script: 'Ask for a raise by listing everything you've done this year' - verdict: tweak. Lead with the next-year scope and the market data instead, with a 60-second script for the opening of the conversation",
-      "format": "Bad Advice, Better Script",
-      "why_it_hooks": "Most people prepare a list of past achievements, so a video saying that is only half the case is a real surprise. It gives a clear structure for a high-stakes conversation, building on the pay pillar without repeating the earlier offer-counter videos."
-    },
-    {
       "topic": "'Send a thank-you email within 24 hours' is only half the job: the 4-sentence version that answers an objection the interviewer raised",
       "format": "Bad Advice, Better Script",
       "why_it_hooks": "Nearly everyone sends a generic thank-you, so a version that does real work is a fresh angle on a ritual people already do. The verdict is 'keep, but fix the content', and the script is a template viewers can paste straight into an email."
@@ -68,14 +63,69 @@
   ],
   "n1": [
     {
-      "topic": "Skip It / Swap It: London. The Changing of the Guard at Buckingham Palace, Oxford Street, the London Eye, Piccadilly Circus at night and Borough Market on a Saturday lunchtime. Swaps include the Horse Guards daily ceremony and quieter market days.",
-      "format": "Skip It / Swap It",
-      "why_it_hooks": "Each verdict is based on crowds and time cost rather than on whether the place is good. Viewers see where an hour is wasted and what to do with it instead."
-    },
-    {
       "topic": "72 hours in Hobart at a slow pace, with no more than two anchors a day: MONA by ferry, Salamanca Market on Saturday, a Mount Wellington drive with a weather check, and a long seafood lunch on the waterfront.",
       "format": "Hours in Place, One Constraint",
       "why_it_hooks": "It's a less-covered city, and a two-anchor rule shows what slow pacing looks like in practice, with the weather-dependent mountain stop planned as a flexible slot."
+    },
+    {
+      "topic": "Skip It / Swap It: London. Madame Tussauds, a Buckingham Palace Changing of the Guard scrum, the London Eye at sunset, Oxford Street shopping and Big Ben tower tours. Each gets a verdict and a better swap, such as free views from the Sky Garden (booked ahead) or a Thames Clippers boat.",
+      "format": "Skip It / Swap It",
+      "why_it_hooks": "It opens with a fact most visitors miss: tours inside the Elizabeth Tower (Big Ben) are only open to UK residents. Each verdict is tied to money and queue time, so viewers can decide quickly."
+    },
+    {
+      "topic": "What happens if you rent a car for a 3-day New York City trip: Manhattan congestion pricing, garage rates, bridge and tunnel tolls, and the time lost circling for parking compared with a weekly MetroCard-style OMNY fare cap",
+      "format": "What Happens If",
+      "why_it_hooks": "Many people assume a car adds flexibility. This walks through a realistic cost and stress timeline hour by hour and ends with a clear rule for when a car makes sense (almost never for a city-only trip)."
+    },
+    {
+      "topic": "Toronto Pearson to downtown: UP Express vs TTC bus plus subway vs rideshare, compared on door-to-door time, cost, luggage and rush-hour risk, depending on whether you're staying near Union Station or in the west end",
+      "format": "Hours in Place, One Constraint",
+      "why_it_hooks": "It answers a search many travelers have before arriving. The 25-minute UP Express train to Union is the headline, but the video shows when it isn't the best choice for a specific neighborhood."
+    },
+    {
+      "topic": "A rainy day in Melbourne that's good enough to be Plan A: the free NGV International collection, the State Library Victoria reading room, a laneway coffee crawl under cover, and a long lunch at Queen Victoria Market",
+      "format": "Constraint-first itinerary",
+      "why_it_hooks": "Melbourne's changeable weather is well known. The plan is built around free, indoor, walkable stops with a stated 'we deliberately left out' list, so rain becomes the reason to go."
+    },
+    {
+      "topic": "36 hours in Philadelphia on foot with no car: Independence Hall timed tickets, Reading Terminal Market for lunch, a Museum of Art stop and a walk along the Schuylkill, with walking times between each stop",
+      "format": "Hours in Place, One Constraint",
+      "why_it_hooks": "Philadelphia is an underrated city break and compact enough for a no-car plan. The video explains the small booking step (timed Independence Hall tickets) that people skip, and shows what fits and what doesn't."
+    },
+    {
+      "topic": "What happens if you show up in Edinburgh in August without a hotel booked: Fringe and Festival crowds, nightly rates versus shoulder season, fallback areas to stay, and the realistic cost of waiting until the last minute",
+      "format": "What Happens If",
+      "why_it_hooks": "It tests a common risky choice with realistic scenarios: the cost, the commute and the stress. It ends with a booking-window rule of thumb."
+    },
+    {
+      "topic": "Skip It / Swap It: Toronto. The CN Tower EdgeWalk, Eaton Centre, a Niagara Falls day trip squeezed into a short stay, and Yonge-Dundas Square, with swaps like the Toronto Islands ferry for the skyline view, Kensington Market, and a TTC streetcar ride.",
+      "format": "Skip It / Swap It",
+      "why_it_hooks": "The Toronto Islands ferry gives a skyline view for a fraction of the price of paid observation decks. Honest verdicts on a day trip to Niagara Falls help people decide whether to attempt it in a short stay."
+    },
+    {
+      "topic": "Montreal or Toronto for your first Canadian city break? A decision framework covering food and walkability, how easy it is to get around without a car, winter versus summer, and how many days each city needs.",
+      "format": "Trip-planning decision",
+      "why_it_hooks": "It gives a clear framework (trip length, season, interests, budget) instead of a vague comparison. Viewers can score their own priorities and get a pick."
+    },
+    {
+      "topic": "72 hours in Quebec City at a slow pace: Old Quebec on foot, the funicular, Dufferin Terrace, the free Plains of Abraham, and a long day with nothing scheduled. Includes a hill-and-stairs warning and a 'we deliberately left out' list.",
+      "format": "Hours in Place, One Constraint",
+      "why_it_hooks": "The city is small enough that a slow pace is realistic. The video shows how few things you need to fill three days, and it covers the steep sections, which walking-time maps tend to hide."
+    },
+    {
+      "topic": "What happens if you stay in Jersey City or Long Island City instead of Midtown Manhattan: the nightly saving, the PATH or subway ride into the city, late-night return trips and which kinds of trips it works for",
+      "format": "What Happens If",
+      "why_it_hooks": "Hotel prices in Midtown are a big pain point. This tests the trade-off with real commute times and a verdict by traveler type (first-timers, families, late-night people)."
+    },
+    {
+      "topic": "Your first 8 hours in London after an overnight flight from North America: bag storage when hotel check-in is hours away, a low-effort walk, a real lunch, and the daylight-and-bedtime approach to beating jet lag",
+      "format": "Slow and sane pacing",
+      "why_it_hooks": "It tackles the unglamorous first day that ruins many trips. It is practical and low-effort, built around being tired, and has a clear schedule with walking times."
+    },
+    {
+      "topic": "Skip It / Swap It: Rome. The Pantheon now that it charges entry, the Spanish Steps at midday, Trevi Fountain at peak hours, a Colosseum visit without a plan, and a Campo de' Fiori dinner. Each gets a verdict and a quieter or smarter alternative.",
+      "format": "Skip It / Swap It",
+      "why_it_hooks": "The Pantheon's entry fee for visitors since 2023 is a surprising change that many guides haven't caught up with. Timing-based verdicts (go early or late, or skip) help viewers save hours."
     }
   ]
 }
