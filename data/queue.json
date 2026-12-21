@@ -140,5 +140,168 @@
     "asset_id": 911346360,
     "asset_url": "https://github.com/mxbeardsly/blankface/releases/download/review-videos/202612201545-n2-three-ways-to-disagree-with-yo.mp4",
     "issue": 54
+  },
+  "202612211952-n1-montreal-or-toronto-first-pick": {
+    "id": "202612211952-n1-montreal-or-toronto-first-pick",
+    "niche": "n1",
+    "kind": "short",
+    "topic": "Montreal or Toronto for your first Canadian city break? A decision framework covering food and walkability, how easy it is to get around without a car, winter versus summer, and how many days each city needs.",
+    "script": {
+      "title": "Montreal or Toronto First? Pick by Days and Season",
+      "hook_text": "Montreal or Toronto? Decide fast.",
+      "beats": [
+        {
+          "narration": "Your first Canadian city break probably belongs in Montreal.",
+          "visual": "Montreal street aerial"
+        },
+        {
+          "narration": "Three days, food, and walking? Montreal. Four or five days, plus Niagara? Toronto.",
+          "visual": "traveler studying map cafe"
+        },
+        {
+          "narration": "Montreal's core is compact, so metro and feet work without a car. The cost: French comes first on most signs.",
+          "visual": "Montreal metro station"
+        },
+        {
+          "narration": "Toronto sprawls. Subway and streetcars work, but rides between neighbourhoods run longer. Niagara is about 1.5 hours' drive without traffic, often two or more on busy days, so budget a full day.",
+          "visual": "Toronto streetcar downtown"
+        },
+        {
+          "narration": "Skip the CN Tower's LookOut or SkyPod on a grey day. Cloud or fog can limit views at either, and you still pay plus queue. The island ferry is a cheaper skyline view.",
+          "visual": "Toronto skyline ferry"
+        },
+        {
+          "narration": "Winter favours Montreal if you want snow: common from late November to early April, heaviest December to February. Summer suits both. Tell me your city and constraint in the comments, and I'll build the plan in a future video.",
+          "visual": "snowy Montreal street"
+        }
+      ],
+      "description": "A quick decision framework for choosing between Montreal and Toronto for a first Canadian city break, covering walkability, getting around without a car, season, and days needed. Links are in the channel bio.",
+      "hashtags": [
+        "#Montreal",
+        "#Toronto",
+        "#CanadaTravel",
+        "#CityBreak",
+        "#TravelTips"
+      ],
+      "pinned_comment": "Tell me your city and your constraint (budget, season, kids, mobility) and I'll build the plan in a future video.",
+      "resources": [],
+      "destination": "",
+      "claims": [
+        "The drive from Toronto to Niagara Falls is about 1.5 hours without traffic, and often 2 hours or more on busy days",
+        "Montreal is a majority French-speaking city where French is prominent on signage",
+        "Montreal has a metro system and a compact walkable central area",
+        "Toronto has a subway and streetcar network",
+        "The CN Tower has a LookOut level and a higher SkyPod level, and cloud or fog can limit views at either",
+        "A ferry runs from Toronto's harbourfront to the Toronto Islands with skyline views",
+        "Montreal snow is common from late November to early April, with the heaviest snowfall from December through February"
+      ]
+    },
+    "check_notes": [
+      {
+        "text": "Links are in the channel bio.",
+        "issue": "The resources array is empty, so the description refers to links that are not provided in the script package. Unverified promotional links can also draw scrutiny under YouTube's policies on misleading or spammy content.",
+        "fix": "Add the actual resource links to the resources array, or remove the reference. If links are affiliate links, disclose that in the description."
+      },
+      {
+        "text": "The cost: French comes first on most signs.",
+        "issue": "The wording is imprecise. Under Quebec's French Language Charter, French must be predominant on public signage, which is not the same as French appearing first on most signs.",
+        "fix": "Rewrite as: 'French is required to be predominant on public signs, so expect mostly French signage.'"
+      },
+      {
+        "text": "Three days, food, and walking? Montreal. Four or five days, plus Niagara? Toronto.",
+        "issue": "The decision rules are presented as firm guidance but are the creator's opinion, not sourced. The title promises a decision based on days and season, so this is acceptable, but the channel should not present subjective preferences as objective facts.",
+        "fix": "Frame the rules as a suggested starting point, for example: 'A good rule of thumb is...', so viewers know it is a recommendation."
+      },
+      {
+        "text": "Toronto sprawls... rides between neighbourhoods run longer.",
+        "issue": "This is a subjective comparison with no supporting data on travel times, and it is stated as fact.",
+        "fix": "Soften to 'Toronto is more spread out, so many cross-city trips take longer,' or add a specific example route with approximate travel time."
+      }
+    ],
+    "credits": [
+      "Matthias_Groeneveld on Pixabay",
+      "caelan on Pixabay",
+      "Coverr-Free-Footage on Pixabay",
+      "Life-Of-Vids on Pixabay",
+      "ReinhardSinger on Pixabay",
+      "Murati on Pixabay"
+    ],
+    "duration": 58.7,
+    "created": "2026-12-21T19:53:39.479485+00:00",
+    "asset_id": 917610448,
+    "asset_url": "https://github.com/mxbeardsly/blankface/releases/download/review-videos/202612211952-n1-montreal-or-toronto-first-pick.mp4",
+    "issue": 57
+  },
+  "202612211954-n2-your-status-update-is-hiding-t": {
+    "id": "202612211954-n2-your-status-update-is-hiding-t",
+    "niche": "n2",
+    "kind": "short",
+    "topic": "Rewrite It Live: a rambling project status update rewritten so the decision you need is in the first line",
+    "script": {
+      "title": "Your Status Update Is Hiding the Decision You Need",
+      "hook_text": "Your update buries the ask",
+      "beats": [
+        {
+          "narration": "Your status update is burying the one thing you need.",
+          "visual": "frustrated office worker laptop"
+        },
+        {
+          "narration": "The ramble: \"Quick update, vendor's late, testing ran long, thoughts?\"",
+          "visual": "typing long email"
+        },
+        {
+          "narration": "Try: \"I need a decision by Friday. Push launch to the 14th, or cut reporting and keep the 7th. I'd cut reporting.\"",
+          "visual": "manager reading laptop"
+        },
+        {
+          "narration": "Put the ask in the first line, since a busy reader may not get further. Context comes after.",
+          "visual": "busy manager scrolling phone"
+        },
+        {
+          "narration": "With a boss who punishes bad news, or on a more indirect team, keep the recommendation but soften the wording. \"Could we decide by Friday?\" can land better.",
+          "visual": "tense office meeting"
+        },
+        {
+          "narration": "Save this script for the next time you need it, and tell me in the comments which piece of career advice I should test next.",
+          "visual": "person saving phone notes"
+        }
+      ],
+      "description": "A rambling project update rewritten so the decision you need is in the first line. Exact wording to copy, plus when to soften it for a tougher boss or a more indirect team.",
+      "hashtags": [
+        "#workplacecommunication",
+        "#careeradvice",
+        "#managingup",
+        "#emailtips",
+        "#sayitbetteratwork"
+      ],
+      "pinned_comment": "Which update do you dread writing most: delays, budget, or scope changes? Drop it below and I might rewrite it live.",
+      "resources": [
+        "Bottom line up front (BLUF) writing approach"
+      ],
+      "destination": "",
+      "claims": [
+        "Many workplace writing guides recommend putting the main point or request first (the 'bottom line up front' approach)."
+      ]
+    },
+    "check_notes": [
+      {
+        "text": "With a boss who punishes bad news, or on a more indirect team, keep the recommendation but soften the wording. \"Could we decide by Friday?\" can land better.",
+        "issue": "The narration says to keep the recommendation, but the example softened line drops it entirely. It asks for a decision without stating the options or the preferred choice, so it contradicts the advice it illustrates.",
+        "fix": "Show a softened version that keeps the recommendation, for example: \"Could we decide by Friday? I'd lean toward cutting reporting to keep the 7th.\""
+      }
+    ],
+    "credits": [
+      "huchideng0769 on Pixabay",
+      "LisaRedfern on Pixabay",
+      "DespiertaYa on Pixabay",
+      "Yasir1120 on Pixabay",
+      "DespiertaYa on Pixabay",
+      "RoyBuri on Pixabay"
+    ],
+    "duration": 39.9,
+    "created": "2026-12-21T19:55:09.269967+00:00",
+    "asset_id": 917616215,
+    "asset_url": "https://github.com/mxbeardsly/blankface/releases/download/review-videos/202612211954-n2-your-status-update-is-hiding-t.mp4",
+    "issue": 58
   }
 }
