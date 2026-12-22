@@ -303,5 +303,149 @@
     "asset_id": 917616215,
     "asset_url": "https://github.com/mxbeardsly/blankface/releases/download/review-videos/202612211954-n2-your-status-update-is-hiding-t.mp4",
     "issue": 58
+  },
+  "202612221736-n1-72-slow-hours-in-quebec-city-w": {
+    "id": "202612221736-n1-72-slow-hours-in-quebec-city-w",
+    "niche": "n1",
+    "kind": "short",
+    "topic": "72 hours in Quebec City at a slow pace: Old Quebec on foot, the funicular, Dufferin Terrace, the free Plains of Abraham, and a long day with nothing scheduled. Includes a hill-and-stairs warning and a 'we deliberately left out' list.",
+    "script": {
+      "title": "72 Slow Hours in Quebec City: What to Do, and What to Skip",
+      "hook_text": "Day three: schedule nothing",
+      "beats": [
+        {
+          "narration": "Three days in Quebec City, and one day is empty.",
+          "visual": "empty cafe table morning"
+        },
+        {
+          "narration": "The plan is for slow travelers without a car. Everything central is walkable.",
+          "visual": "Quebec City old town street"
+        },
+        {
+          "narration": "Day one, Old Quebec on foot. Day two, Dufferin Terrace, then the funicular down. It saves a steep climb. Fares change, so check the current price, and expect queues in peak season.",
+          "visual": "Quebec funicular Dufferin Terrace"
+        },
+        {
+          "narration": "The Plains of Abraham park is free to enter, though some museum and exhibit areas charge. Give it two hours. Expect hills and little shade.",
+          "visual": "Plains of Abraham park walking"
+        },
+        {
+          "narration": "Warning: this city is stairs and slopes. With strollers or bad knees, stay mostly in Upper Town.",
+          "visual": "steep stairs old city"
+        },
+        {
+          "narration": "Skip the paid Château Frontenac tour unless you love hotel history. The terrace is a popular free spot for viewing it.",
+          "visual": "Chateau Frontenac exterior"
+        },
+        {
+          "narration": "We left out Montmorency Falls and Île d'Orléans. Both need extra transport time.",
+          "visual": "countryside road bus window"
+        },
+        {
+          "narration": "Day three: coffee, wander, nap. Tell me your city and your constraint in the comments, and I'll build the plan in a future video.",
+          "visual": "person drinking coffee cafe"
+        }
+      ],
+      "description": "A slow 72-hour plan for Quebec City: Old Quebec on foot, Dufferin Terrace, the funicular, the Plains of Abraham park and one deliberately empty day. Includes a hills-and-stairs warning, one skip, and what we left out. Not a firsthand trip report. Fares, hours and access can change, so check official sources before you go.",
+      "hashtags": [
+        "#QuebecCity",
+        "#SlowTravel",
+        "#TravelTips",
+        "#Canada",
+        "#CityBreak"
+      ],
+      "pinned_comment": "Which would you protect: the empty day or one more sight? Tell me your city and your constraint, and I'll plan it.",
+      "resources": [],
+      "destination": "Quebec City",
+      "claims": [
+        "Dufferin Terrace is a public promenade beside the Château Frontenac, free to walk.",
+        "The funicular connects Upper Town and Lower Town in Old Quebec.",
+        "The Plains of Abraham park is free to enter and walk; some museum and exhibit areas charge admission.",
+        "Old Quebec has many hills and stairs.",
+        "Montmorency Falls and Île d'Orléans are outside Old Quebec and need transport.",
+        "Château Frontenac offers paid guided tours."
+      ]
+    },
+    "check_notes": [],
+    "credits": [
+      "Life-Of-Vids on Pixabay",
+      "Coverr-Free-Footage on Pixabay",
+      "max_bbb on Pixabay",
+      "Matthias_Groeneveld on Pixabay",
+      "zillurrahman1 on Pixabay",
+      "Naataraja on Pixabay",
+      "Matthias_Groeneveld on Pixabay",
+      "ArtFlores99 on Pixabay"
+    ],
+    "duration": 58.5,
+    "created": "2026-12-22T17:38:13.643747+00:00",
+    "asset_id": 922997162,
+    "asset_url": "https://github.com/mxbeardsly/blankface/releases/download/review-videos/202612221736-n1-72-slow-hours-in-quebec-city-w.mp4",
+    "issue": 59
+  },
+  "202612221738-n2-when-never-say-no-to-your-boss": {
+    "id": "202612221738-n2-when-never-say-no-to-your-boss",
+    "niche": "n2",
+    "kind": "short",
+    "topic": "'Never say no to your manager' vs. the trade-off script: 'Yes, and here's what moves to make room'",
+    "script": {
+      "title": "When 'Never Say No to Your Boss' Backfires (Script Inside)",
+      "hook_text": "Never say no? Bad advice.",
+      "beats": [
+        {
+          "narration": "'Never say no to your boss' is advice I think often backfires.",
+          "visual": "stressed office worker desk"
+        },
+        {
+          "narration": "Try this: 'Yes, I can do that. To make room, should the client report move to Friday?'",
+          "visual": "manager employee conversation"
+        },
+        {
+          "narration": "The weak version is 'Sure, no problem.' Followed by a quiet weekend of resentment.",
+          "visual": "laptop late evening home"
+        },
+        {
+          "narration": "It can work because you're not refusing. You're showing the cost and letting them pick the priority.",
+          "visual": "sticky notes task board"
+        },
+        {
+          "narration": "Context matters. A boss who wants everything may push back, and juniors have less room. Then ask, 'Which should I do first?'",
+          "visual": "junior employee meeting"
+        },
+        {
+          "narration": "Save this script for the next time you need it, and tell me in the comments which piece of career advice I should test next.",
+          "visual": "person typing comment phone"
+        }
+      ],
+      "description": "'Never say no to your manager' sounds safe, but in my experience it can hide the cost of the extra work. Here is a trade-off script that says yes while showing what has to move, plus when it can backfire. This tends to work with reasonable managers; adjust for your boss and seniority.",
+      "hashtags": [
+        "#careeradvice",
+        "#workplace",
+        "#managingup",
+        "#workscripts",
+        "#saybetteratwork"
+      ],
+      "pinned_comment": "Script to copy: 'Yes, I can do that. To make room, should [task] move to [day]?' Weaker version: 'Sure, no problem.' Has this worked, or flopped, with your boss? Tell me below.",
+      "resources": [
+        "Your team's current priority list or task board",
+        "Your company's workload or prioritisation policy, if one exists"
+      ],
+      "destination": "",
+      "claims": []
+    },
+    "check_notes": [],
+    "credits": [
+      "SYG_Anime on Pixabay",
+      "Eaktas06 on Pixabay",
+      "u_9cdufm6xxs on Pixabay",
+      "Coverr-Free-Footage on Pixabay",
+      "adege on Pixabay",
+      "Amorn_mimi on Pixabay"
+    ],
+    "duration": 35.4,
+    "created": "2026-12-22T17:39:58.670827+00:00",
+    "asset_id": 923005376,
+    "asset_url": "https://github.com/mxbeardsly/blankface/releases/download/review-videos/202612221738-n2-when-never-say-no-to-your-boss.mp4",
+    "issue": 60
   }
 }
