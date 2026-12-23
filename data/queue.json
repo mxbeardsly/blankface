@@ -447,5 +447,170 @@
     "asset_id": 923005376,
     "asset_url": "https://github.com/mxbeardsly/blankface/releases/download/review-videos/202612221738-n2-when-never-say-no-to-your-boss.mp4",
     "issue": 60
+  },
+  "202612231726-n1-staying-in-jersey-city-or-lic": {
+    "id": "202612231726-n1-staying-in-jersey-city-or-lic",
+    "niche": "n1",
+    "kind": "short",
+    "topic": "What happens if you stay in Jersey City or Long Island City instead of Midtown Manhattan: the nightly saving, the PATH or subway ride into the city, late-night return trips and which kinds of trips it works for",
+    "script": {
+      "title": "Staying in Jersey City or LIC Instead of Midtown: Who Should Do It",
+      "hook_text": "Cheaper hotel, hidden costs",
+      "beats": [
+        {
+          "narration": "That cheaper hotel across the river isn't always cheaper.",
+          "visual": "New York skyline from river"
+        },
+        {
+          "narration": "The plan: sleep in Jersey City or Long Island City, spend your days in Manhattan. It tends to suit longer stays, where a nightly rate gap has time to add up.",
+          "visual": "Jersey City waterfront skyline"
+        },
+        {
+          "narration": "Both connect to Midtown by PATH or the 7 train. Ride time depends on your exact station, so check the current PATH and MTA timetables. You trade a ride for a lower rate, if there is one.",
+          "visual": "subway train arriving platform"
+        },
+        {
+          "narration": "Both run all night, but trains come less often after midnight. Expect a wait. That's from published schedules, not my own stays.",
+          "visual": "empty subway platform night"
+        },
+        {
+          "narration": "Skip it for a single night, or a theatre trip with late curtains. Often the commute eats the saving, depending on the rate gap.",
+          "visual": "Broadway theater lights night"
+        },
+        {
+          "narration": "Travelling with kids or tired knees? Pay for Midtown. Tell me your city and your constraint in the comments, and I'll build the plan in a future video.",
+          "visual": "family walking city street"
+        }
+      ],
+      "description": "Staying in Jersey City or Long Island City can cut your hotel bill, but the ride and late-night trains are the trade-off. Here's who it suits and who should pay for Midtown. Based on published PATH and MTA schedule information, not firsthand stays. Sources are listed in the resources.",
+      "hashtags": [
+        "#NewYorkCity",
+        "#TravelTips",
+        "#BudgetTravel",
+        "#JerseyCity",
+        "#LongIslandCity",
+        "#FewerBetterDays"
+      ],
+      "pinned_comment": "Tell me your city and your constraint in the comments, and I'll build the plan in a future video.",
+      "resources": [
+        "MTA subway schedules and service information: https://www.mta.info",
+        "Port Authority (PANYNJ) PATH schedules and service information: https://www.panynj.gov/path/en/index.html"
+      ],
+      "destination": "New York City",
+      "claims": [
+        "The PATH train operates 24 hours a day.",
+        "The New York City subway operates 24 hours a day.",
+        "PATH and subway service is less frequent overnight than during the day."
+      ]
+    },
+    "check_notes": [
+      {
+        "text": "Often the commute eats the saving, depending on the rate gap.",
+        "issue": "This is an unsourced generalization about cost savings. The script gives no fares, rates, or time estimates to support it.",
+        "fix": "State it as conditional, e.g., 'Compare the nightly rate difference against the round-trip fare and time. If the saving is small, the commute may cancel it out.'"
+      },
+      {
+        "text": "Cheaper hotel, hidden costs",
+        "issue": "The hook promises hidden costs, but the narration never names a specific cost beyond ride time and overnight waits. Fares, the cost of transit passes, and extra trip time are not covered.",
+        "fix": "Either name the costs the video covers (round-trip PATH or subway fares, travel time per day) or change the hook to match what is actually discussed."
+      },
+      {
+        "text": "Sources are listed in the resources.",
+        "issue": "The resources are generic homepages (mta.info and the PANYNJ PATH page), not the specific schedule or fare pages the narration relies on. The 'published schedules' claim is harder for viewers to verify.",
+        "fix": "Link the exact timetable and fare pages for PATH and the 7 train, and note the date the schedules were checked."
+      },
+      {
+        "text": "Both run all night, but trains come less often after midnight. Expect a wait.",
+        "issue": "Overnight frequency is stated without a figure. Also, the script does not say which routes or stations are affected, and service patterns change.",
+        "fix": "Add the typical overnight headway from the current published timetable, with the date it was checked, or say 'check the current timetable for your line' without asserting a general pattern."
+      },
+      {
+        "text": "#FewerBetterDays",
+        "issue": "Off-topic hashtag unrelated to the video's content, which may read as spammy and mislead search or recommendation.",
+        "fix": "Replace with relevant tags such as #NYCHotels or #NYCTransit."
+      }
+    ],
+    "credits": [
+      "Coverr-Free-Footage on Pixabay",
+      "BZprod on Pixabay",
+      "Sarowar2222 on Pixabay",
+      "Danishsiddiqui on Pixabay",
+      "YounStudios on Pixabay",
+      "SAHN_VIT on Pixabay"
+    ],
+    "duration": 51.3,
+    "created": "2026-12-23T17:27:56.916871+00:00",
+    "asset_id": 929419499,
+    "asset_url": "https://github.com/mxbeardsly/blankface/releases/download/review-videos/202612231726-n1-staying-in-jersey-city-or-lic.mp4",
+    "issue": 61
+  },
+  "202612231728-n2-what-happens-if-you-ask-about": {
+    "id": "202612231728-n2-what-happens-if-you-ask-about",
+    "niche": "n2",
+    "kind": "short",
+    "topic": "What happens if you end an interview by asking 'Do you have any hesitations about my fit for this role?'",
+    "script": {
+      "title": "What Happens If You Ask About Their Hesitations?",
+      "hook_text": "Bold question or big mistake?",
+      "beats": [
+        {
+          "narration": "Is asking about hesitations bold, or a mistake?",
+          "visual": "job interview handshake"
+        },
+        {
+          "narration": "I lean bold. Try: \"Do you have any hesitations about my fit for this role? I'd rather answer them now.\"",
+          "visual": "candidate speaking interviewer"
+        },
+        {
+          "narration": "Unspoken doubts can shape the decision without you. A doubt you hear, you get a chance to answer.",
+          "visual": "hiring manager taking notes"
+        },
+        {
+          "narration": "The weak version is \"So, how did I do?\" That gets a polite nothing.",
+          "visual": "awkward office smile"
+        },
+        {
+          "narration": "It can backfire with a rushed interviewer, or where directness reads as pushy. Softer: \"Is there anything I can clarify?\"",
+          "visual": "interviewer checking watch"
+        },
+        {
+          "narration": "If they name a concern, don't argue. Say: \"Fair. Here's a time I handled exactly that.\"",
+          "visual": "calm professional conversation"
+        },
+        {
+          "narration": "Save this script for the next time you need it, and tell me in the comments which piece of career advice I should test next.",
+          "visual": "person typing laptop"
+        }
+      ],
+      "description": "Asking an interviewer about their hesitations can surface doubts while you can still answer them. Here is the exact wording, a weaker version, and when it can backfire. This tends to work best when you read the room first.",
+      "hashtags": [
+        "#interviewtips",
+        "#jobinterview",
+        "#careeradvice",
+        "#sayitbetteratwork",
+        "#hiring"
+      ],
+      "pinned_comment": "Would you ask this at the end of an interview, or does it feel too risky? Tell me your version of the wording.",
+      "resources": [],
+      "destination": "",
+      "claims": [
+        "Norms around directness in interviews vary between countries and workplaces."
+      ]
+    },
+    "check_notes": [],
+    "credits": [
+      "oybekostanov on Pixabay",
+      "conte_public on Pixabay",
+      "Amorn_mimi on Pixabay",
+      "Roque_dg on Pixabay",
+      "Krzysiu4724 on Pixabay",
+      "xBriantcx on Pixabay",
+      "conte_public on Pixabay"
+    ],
+    "duration": 42.3,
+    "created": "2026-12-23T17:29:36.400006+00:00",
+    "asset_id": 929427060,
+    "asset_url": "https://github.com/mxbeardsly/blankface/releases/download/review-videos/202612231728-n2-what-happens-if-you-ask-about.mp4",
+    "issue": 62
   }
 }
