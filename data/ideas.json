@@ -1,11 +1,6 @@
 {
   "n2": [
     {
-      "topic": "Rewrite It Live: the cover letter opening 'I am writing to apply for the position of...' turned into a 3-line opener a hiring manager keeps reading",
-      "format": "Rewrite It Live",
-      "why_it_hooks": "Nearly everyone has written that opening line. The before-and-after shows exactly what to replace it with: a specific reason for the company, a relevant result, and a clear link between them."
-    },
-    {
       "topic": "'Reply fast to look engaged' is burning you out: the response-window and end-of-day note approach for remote workers",
       "format": "Bad Advice, Better Script",
       "why_it_hooks": "It argues that instant replies are a weak signal of engagement and offers a visible alternative. The scripts cover a status line, a message about response times, and a short end-of-day summary, which solves the 'looking disengaged' worry."
@@ -23,14 +18,69 @@
   ],
   "n1": [
     {
-      "topic": "Your first 8 hours in London after an overnight flight from North America: bag storage when hotel check-in is hours away, a low-effort walk, a real lunch, and the daylight-and-bedtime approach to beating jet lag",
-      "format": "Slow and sane pacing",
-      "why_it_hooks": "It tackles the unglamorous first day that ruins many trips. It is practical and low-effort, built around being tired, and has a clear schedule with walking times."
-    },
-    {
       "topic": "Skip It / Swap It: Rome. The Pantheon now that it charges entry, the Spanish Steps at midday, Trevi Fountain at peak hours, a Colosseum visit without a plan, and a Campo de' Fiori dinner. Each gets a verdict and a quieter or smarter alternative.",
       "format": "Skip It / Swap It",
       "why_it_hooks": "The Pantheon's entry fee for visitors since 2023 is a surprising change that many guides haven't caught up with. Timing-based verdicts (go early or late, or skip) help viewers save hours."
+    },
+    {
+      "topic": "48 hours in Montreal on a modest budget: Jean-Talon Market for lunch, a bagel stop, the Mount Royal walk, Old Montreal early before the tour groups, and the Metro instead of taxis, with walking times and a 'we left out' list",
+      "format": "Hours in Place, One Constraint",
+      "why_it_hooks": "A real budget cap in a city people assume is expensive. The stop-by-stop schedule and the explicit skip list make it a plan viewers can copy."
+    },
+    {
+      "topic": "Skip It / Swap It: New Orleans. Bourbon Street after dark, the Café du Monde queue, a big-group ghost tour and a swamp tour. Swaps include Frenchmen Street for live music, the St. Charles streetcar, and Magazine Street",
+      "format": "Skip It / Swap It",
+      "why_it_hooks": "New Orleans is one of the most over-romanticised US city breaks. Honest verdicts, including 'do it, but at a different hour', give people a reason to watch before booking."
+    },
+    {
+      "topic": "A rainy day in Seattle that's good enough to be Plan A: Pike Place at opening, the Central Library as a free architecture stop, the Seattle Art Museum, and a long coffee stop, with indoor walking times",
+      "format": "Plan B good enough to be Plan A (rain backup guide)",
+      "why_it_hooks": "Seattle's rain is the one thing every visitor worries about. The plan turns the weather into the reason the day works, not a problem to survive."
+    },
+    {
+      "topic": "Melbourne Airport to the CBD: SkyBus vs rideshare vs taxi, compared on time, cost, luggage and which part of the city you're staying in, including why there's no airport train yet (check current status before travelling)",
+      "format": "Logistics explainer",
+      "why_it_hooks": "Visitors from the US and UK expect a rail link and are surprised when there isn't one. A clear comparison by arrival time and destination removes a stressful first-hour decision."
+    },
+    {
+      "topic": "Edinburgh or Glasgow for a 3-day city break? A simple framework covering museums, nightlife, walkability, day trips and cost, with a verdict for each type of traveller",
+      "format": "Trip-planning decision framework",
+      "why_it_hooks": "Plenty of people are stuck on this exact choice, and it avoids the 'best city' answer by giving a decision rule for each traveller type."
+    },
+    {
+      "topic": "What happens if you turn up at the Warner Bros. Studio Tour London (Harry Potter) without a booking: why entry needs advance timed tickets, how far ahead it's worth booking, what the transport from London involves, and a fallback plan if you miss out",
+      "format": "What Happens If",
+      "why_it_hooks": "It's a costly, widely misunderstood planning trap: people assume they can just show up. The outcome walk-through and the Plan B turn it into a practical booking-window guide."
+    },
+    {
+      "topic": "Skip It / Swap It: London. Madame Tussauds, the Changing of the Guard crowd, the London Eye, Oxford Street shopping and Camden Market on a Saturday. Verdicts include free alternatives such as the Thames Path, Borough Market on a weekday, and the Sky Garden with a free booking",
+      "format": "Skip It / Swap It",
+      "why_it_hooks": "London is a top-searched city with many famous overpriced or overcrowded things. Honest 'do differently' verdicts, plus a free viewpoint that needs booking ahead, feel useful rather than contrarian."
+    },
+    {
+      "topic": "Banff without a car: how the Parks Canada shuttles and local transit work for Lake Louise and Moraine Lake (private cars can't use the Moraine Lake road), what to reserve early, and what a realistic 3-day plan looks like",
+      "format": "Logistics explainer / constraint-first itinerary",
+      "why_it_hooks": "Visitors planning around a rental car often miss the access rules. It's a fresh, high-stakes logistics angle for a bucket-list trip."
+    },
+    {
+      "topic": "36 hours in Hobart at a slow pace: the MONA ferry, Salamanca Market if you land on a Saturday, a waterfront lunch, and a deliberately empty late afternoon, with a stated 'we left out' list (including why Port Arthur doesn't fit)",
+      "format": "Hours in Place, One Constraint",
+      "why_it_hooks": "Hobart is a less-covered Australian city, and the plan is honest about what doesn't fit into a short stay. The ferry-to-museum day gives it a distinctive visual hook."
+    },
+    {
+      "topic": "How many things actually fit in a day in Amsterdam: a three-anchor rule (one morning anchor, one afternoon anchor, one evening anchor) tested on a real day with canal walks, one museum and a long lunch",
+      "format": "What Happens If (slow and sane pacing)",
+      "why_it_hooks": "Gives viewers a reusable pacing rule they can apply to any city, and shows the tradeoff by comparing a three-anchor day with a packed one."
+    },
+    {
+      "topic": "What happens if you do Bath as a day trip from London vs staying one night: train times, the Roman Baths timed-entry crowds, the late-afternoon quiet after tour groups leave, and the real cost difference",
+      "format": "What Happens If",
+      "why_it_hooks": "A very common planning question, answered with time and cost on both sides. The 'after the coaches leave' angle is a specific, credible insight."
+    },
+    {
+      "topic": "48 hours in Boston without a car: walk only part of the Freedom Trail rather than all 2.5 miles, then use the T for the rest, with a North End lunch, a Back Bay stroll and a stated 'we deliberately left out' list",
+      "format": "Hours in Place, One Constraint",
+      "why_it_hooks": "It challenges the 'do the whole trail in one go' habit with real walking times and shows how skipping some sites makes the days calmer."
     }
   ]
 }

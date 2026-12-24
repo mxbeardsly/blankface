@@ -612,5 +612,196 @@
     "asset_id": 929427060,
     "asset_url": "https://github.com/mxbeardsly/blankface/releases/download/review-videos/202612231728-n2-what-happens-if-you-ask-about.mp4",
     "issue": 62
+  },
+  "202612241721-n1-what-to-do-on-your-first-day-i": {
+    "id": "202612241721-n1-what-to-do-on-your-first-day-i",
+    "niche": "n1",
+    "kind": "short",
+    "topic": "Your first 8 hours in London after an overnight flight from North America: bag storage when hotel check-in is hours away, a low-effort walk, a real lunch, and the daylight-and-bedtime approach to beating jet lag",
+    "script": {
+      "title": "What to Do on Your First Day in London After an Overnight Flight",
+      "hook_text": "Don't nap in London today",
+      "beats": [
+        {
+          "narration": "Don't nap on your first day in London.",
+          "visual": "tired traveler airport"
+        },
+        {
+          "narration": "This plan is for an overnight arrival, when your hotel room isn't ready until about 3pm.",
+          "visual": "suitcase hotel lobby"
+        },
+        {
+          "narration": "Ask the hotel to hold your bags. Many do, often free. If not, storage apps often cost around £5 to £10 a bag, but prices vary, so check first.",
+          "visual": "luggage storage counter"
+        },
+        {
+          "narration": "Then walk the South Bank, Westminster Bridge to London Bridge. About 1.5 miles, mostly flat, and you get daylight, which helps reset your body clock.",
+          "visual": "Thames South Bank walk"
+        },
+        {
+          "narration": "Eat at Borough Market. The cost is crowds, and hours vary by day, so check before you go.",
+          "visual": "Borough Market food stalls"
+        },
+        {
+          "narration": "Skip the Changing of the Guard today. Standing in a crowd on no sleep isn't worth it, and times vary.",
+          "visual": "Buckingham Palace crowd"
+        },
+        {
+          "narration": "Check in, shower, stay up until about 9pm. You pay with a rough afternoon.",
+          "visual": "hotel room evening"
+        },
+        {
+          "narration": "Tell me your city and your constraint in the comments, and I'll build the plan in a future video.",
+          "visual": "person typing comment phone"
+        }
+      ],
+      "description": "A slow, low-effort plan for your first day in London after an overnight flight: bags, a flat riverside walk, a proper lunch, and a daylight-first approach to jet lag. Links are in the channel bio.",
+      "hashtags": [
+        "#London",
+        "#JetLag",
+        "#LondonTravel",
+        "#TravelTips",
+        "#FewerBetterDays"
+      ],
+      "pinned_comment": "Tell me your city and your constraint (kids, budget, mobility, weather) and I'll build the plan in a future video.",
+      "resources": [
+        "GetYourGuide"
+      ],
+      "destination": "London",
+      "claims": [
+        "Standard hotel check-in times in London are often around 3pm.",
+        "Many hotels will hold luggage for guests before check-in, often free of charge.",
+        "Luggage storage apps in London often charge around £5 to £10 per bag, but prices vary by provider, bag size and location.",
+        "The South Bank walk from Westminster Bridge to London Bridge is about 1.5 miles and mostly flat.",
+        "Borough Market is next to London Bridge and its opening hours vary by day.",
+        "The Changing of the Guard at Buckingham Palace draws large crowds and its schedule varies.",
+        "Morning and daylight light exposure helps reset the body clock when adjusting to a new time zone."
+      ]
+    },
+    "check_notes": [
+      {
+        "text": "Don't nap in London today",
+        "issue": "Stated as an absolute rule. Short naps are commonly recommended for jet lag, so the blanket ban is disputable and could push viewers toward staying awake to the point of harm, for example while driving or after very little sleep.",
+        "fix": "Change to something like \"Avoid long naps on your first day in London\" and add that a short nap of around 20 minutes is usually fine if you're exhausted."
+      },
+      {
+        "text": "Check in, shower, stay up until about 9pm.",
+        "issue": "Specific sleep-schedule instruction presented as universal advice. Sleep and jet-lag recommendations vary by person, and this comes close to medical advice.",
+        "fix": "Soften to a general suggestion, e.g. \"Many travelers find it helps to stay awake until a normal local bedtime,\" and add that people with health conditions or medication should check with a doctor."
+      },
+      {
+        "text": "resources: [\"GetYourGuide\"] and description \"Links are in the channel bio.\"",
+        "issue": "The resource is a booking platform, which suggests affiliate or sponsored links. No paid-promotion or affiliate disclosure appears in the script or description, which YouTube and advertising rules require.",
+        "fix": "Add a clear disclosure in the description (e.g. \"This video contains affiliate links; I may earn a commission at no extra cost to you\") and state the link relationship explicitly, or remove the promotion."
+      },
+      {
+        "text": "About 1.5 miles, mostly flat",
+        "issue": "Approximate distance is plausible but the route length along the riverside path is closer to about 1.6 to 1.7 miles depending on the exact path taken, so \"about 1.5\" is slightly low.",
+        "fix": "Say \"roughly 1.5 to 1.7 miles\" or \"about 2.5 km\" to cover the actual route."
+      }
+    ],
+    "credits": [
+      "Expatsiam on Pixabay",
+      "Coverr-Free-Footage on Pixabay",
+      "Life-Of-Vids on Pixabay",
+      "xBriantcx on Pixabay",
+      "Expatsiam on Pixabay",
+      "xat-ch on Pixabay",
+      "Kanenori on Pixabay",
+      "SYG_Anime on Pixabay"
+    ],
+    "duration": 52.9,
+    "created": "2026-12-24T17:22:43.605617+00:00",
+    "asset_id": 935798293,
+    "asset_url": "https://github.com/mxbeardsly/blankface/releases/download/review-videos/202612241721-n1-what-to-do-on-your-first-day-i.mp4",
+    "issue": 63
+  },
+  "202612241723-n2-rewrite-this-cover-letter-open": {
+    "id": "202612241723-n2-rewrite-this-cover-letter-open",
+    "niche": "n2",
+    "kind": "short",
+    "topic": "Rewrite It Live: the cover letter opening 'I am writing to apply for the position of...' turned into a 3-line opener a hiring manager keeps reading",
+    "script": {
+      "title": "Rewrite This Cover Letter Opener: Role, Result, Reason",
+      "hook_text": "Your first line may be wasting space",
+      "beats": [
+        {
+          "narration": "Your cover letter's first line may be wasting space.",
+          "visual": "person typing laptop"
+        },
+        {
+          "narration": "Cut \"I am writing to apply for the position of.\" They know. That's why you're writing.",
+          "visual": "hiring manager reading"
+        },
+        {
+          "narration": "Try this sample, with a made-up result: \"I saw you're hiring a payroll coordinator. Last year I cut our payroll errors in half. I'd like to do that here.\"",
+          "visual": "typing cover letter"
+        },
+        {
+          "narration": "Role, result, reason. Swap in your own real number.",
+          "visual": "notebook writing notes"
+        },
+        {
+          "narration": "In my view, a specific opener like this gives a reviewer a reason to keep reading.",
+          "visual": "stack of resumes"
+        },
+        {
+          "narration": "Context matters. Some public sector roles, like Australian APS jobs, ask for written responses to selection criteria. Check the posting first.",
+          "visual": "government office building"
+        },
+        {
+          "narration": "Save this video for the next time you write a cover letter, and tell me in the comments which piece of career advice I should test next.",
+          "visual": "person using phone desk"
+        }
+      ],
+      "description": "A rewrite of a common cover letter opener into a three-line version built on role, result and reason. Sample wording to copy and adapt (the result is made up, so use your own real one): \"I saw you're hiring a [role]. Last year I [your real result]. I'd like to do that here.\" Includes a note on when a more formal tone is safer.",
+      "hashtags": [
+        "#coverletter",
+        "#jobsearch",
+        "#careeradvice",
+        "#hiring",
+        "#sayitbetteratwork"
+      ],
+      "pinned_comment": "Paste your current opening line below and I'll tell you what I'd cut. Also: which piece of career advice should I test next?",
+      "resources": [
+        "Your target job posting, to match the role title and tone",
+        "Your last performance review or project notes, to find one real result"
+      ],
+      "destination": "",
+      "claims": [
+        "Some public sector job applications, such as Australian APS roles, ask for written responses to selection criteria."
+      ]
+    },
+    "check_notes": [
+      {
+        "text": "Some public sector roles, like Australian APS jobs, ask for written responses to selection criteria. Check the posting first.",
+        "issue": "The claim is present tense and may be outdated. The APS has revised its recruitment processes in recent years, and the requirement for written responses to selection criteria varies by agency and role, so it is not a reliable blanket statement.",
+        "fix": "Verify against current APS Commission or agency guidance, or soften to: \"Some Australian public sector roles have historically asked for written responses to selection criteria. Always check the current job advertisement.\""
+      },
+      {
+        "text": "\"Last year I cut our payroll errors in half.\"",
+        "issue": "The sample result is a specific quantified claim. Although labelled made-up, viewers may copy it as an actual achievement, and the on-screen text does not clearly mark it as fictional.",
+        "fix": "Add an on-screen label such as \"Example only, invented result\" and use a clearly placeholder format like \"Last year I [specific real result with a number].\""
+      },
+      {
+        "text": "In my view, a specific opener like this gives a reviewer a reason to keep reading.",
+        "issue": "Presented as general advice about hiring reviewers' behaviour without any supporting source. It is framed as opinion, but it is an unsubstantiated generalisation about how employers read applications.",
+        "fix": "Keep the framing as opinion, for example: \"In my experience, a specific opener is easier to remember,\" or cite a source if one is available."
+      }
+    ],
+    "credits": [
+      "Vimeo-Free-Videos on Pixabay",
+      "supercreat on Pixabay",
+      "Coverr-Free-Footage on Pixabay",
+      "DespiertaYa on Pixabay",
+      "AttilaPergel on Pixabay",
+      "antonlukin on Pixabay",
+      "Life-Of-Vids on Pixabay"
+    ],
+    "duration": 45.5,
+    "created": "2026-12-24T17:24:43.954040+00:00",
+    "asset_id": 935808563,
+    "asset_url": "https://github.com/mxbeardsly/blankface/releases/download/review-videos/202612241723-n2-rewrite-this-cover-letter-open.mp4",
+    "issue": 64
   }
 }
