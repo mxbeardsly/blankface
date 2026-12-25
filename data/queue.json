@@ -803,5 +803,193 @@
     "asset_id": 935808563,
     "asset_url": "https://github.com/mxbeardsly/blankface/releases/download/review-videos/202612241723-n2-rewrite-this-cover-letter-open.mp4",
     "issue": 64
+  },
+  "202612251716-n1-rome-2-famous-stops-i-d-skip-a": {
+    "id": "202612251716-n1-rome-2-famous-stops-i-d-skip-a",
+    "niche": "n1",
+    "kind": "short",
+    "topic": "Skip It / Swap It: Rome. The Pantheon now that it charges entry, the Spanish Steps at midday, Trevi Fountain at peak hours, a Colosseum visit without a plan, and a Campo de' Fiori dinner. Each gets a verdict and a quieter or smarter alternative.",
+    "script": {
+      "title": "Rome: 2 Famous Stops I'd Skip and 3 to Do Differently",
+      "hook_text": "Five Rome stops. Two skips, three tweaks.",
+      "beats": [
+        {
+          "narration": "Five famous Rome stops. I'd skip two and change how I do three.",
+          "visual": "Rome street map"
+        },
+        {
+          "narration": "Pantheon: keep it. At filming, entry was about five euros for most visitors; check the official site. Free option: Sant'Ignazio, about five minutes away. Hours vary.",
+          "visual": "Pantheon dome interior"
+        },
+        {
+          "narration": "Spanish Steps at midday: skip. Hot stone, little shade, and sitting is banned. Climb to the Pincio terrace for a free view.",
+          "visual": "Spanish Steps crowd"
+        },
+        {
+          "narration": "Trevi at peak hours: swap the time. Go early or late. Access rules can change, so check before you go.",
+          "visual": "Trevi Fountain night"
+        },
+        {
+          "narration": "Colosseum with no plan: change that. Book a timed ticket ahead. Busy season can sell out.",
+          "visual": "Colosseum exterior queue"
+        },
+        {
+          "narration": "Campo de' Fiori dinner: skip. Great morning market, but night menus are often pricier. Testaccio is a 30 to 40 minute walk.",
+          "visual": "Italian restaurant outdoor tables"
+        },
+        {
+          "narration": "Tell me your city and your constraint in the comments, and I'll build the plan in a future video. Bio links may be affiliate links that earn me a commission. The free options need no booking.",
+          "visual": "traveler holding marked map"
+        }
+      ],
+      "description": "Skip It / Swap It for Rome: the Pantheon's entry fee, the Spanish Steps at midday, Trevi at peak hours, the Colosseum without a plan, and Campo de' Fiori dinners. Each gets a verdict and a smarter alternative. Disclosure: links in the channel bio may be affiliate links that earn me a commission at no extra cost to you. The free alternatives work without any booking. Check current prices, access rules and opening hours before you go, as they change.",
+      "hashtags": [
+        "#Rome",
+        "#RomeTravel",
+        "#ItalyTravel",
+        "#TravelTips",
+        "#SkipItSwapIt"
+      ],
+      "pinned_comment": "Which Rome stop are you tempted to keep anyway? Tell me your city and your constraint, and I'll build the plan in a future video. Disclosure: links in the bio may be affiliate links that earn me a commission. The free options work without booking.",
+      "resources": [
+        "GetYourGuide"
+      ],
+      "destination": "Rome",
+      "claims": [
+        "At the time of filming, the Pantheon in Rome charged most visitors an entry fee of about five euros.",
+        "Sant'Ignazio church in Rome is about a five-minute walk from the Pantheon and has free entry, with opening hours that vary.",
+        "Sitting on the Spanish Steps is banned.",
+        "The Pincio terrace in Rome offers a free view over the city.",
+        "Colosseum entry is by timed ticket and tickets can sell out in busy season.",
+        "Campo de' Fiori holds a morning market.",
+        "Testaccio is about a 30 to 40 minute walk from Campo de' Fiori."
+      ]
+    },
+    "check_notes": [
+      {
+        "text": "Rome: 2 Famous Stops I'd Skip and 3 to Do Differently",
+        "issue": "The title and hook promise three changed stops, but the script gives only two tweaks (Trevi and Colosseum). The Pantheon is marked 'keep it' with no change, so the count doesn't match the content. This is a misleading title relative to the content.",
+        "fix": "Retitle and rephrase the hook to match the content, e.g. 'Rome: 2 Famous Stops I'd Skip and 2 to Do Differently', or add a real third change for another stop."
+      },
+      {
+        "text": "Campo de' Fiori dinner: skip. Great morning market, but night menus are often pricier.",
+        "issue": "The claim that night menus are often pricier at Campo de' Fiori is an unsourced generalization presented as fact.",
+        "fix": "Hedge it as personal experience (e.g. 'In my experience, evening menus cost more') or cite a verifiable source, and avoid sweeping price claims."
+      },
+      {
+        "text": "Trevi at peak hours: swap the time. Go early or late. Access rules can change, so check before you go.",
+        "issue": "The advice is vague about current access. Trevi has introduced timed-access and booking arrangements in recent years, so telling viewers to just 'go early or late' without naming the current rules may be outdated or misleading.",
+        "fix": "Verify the current Trevi access rules at filming time and state them specifically, or say only that rules have changed and link to the official source."
+      },
+      {
+        "text": "Pantheon: keep it. At filming, entry was about five euros for most visitors; check the official site.",
+        "issue": "The fee is stated without a date or verifiable source, and 'most visitors' is vague. The fee structure has also changed over time, so the claim may not hold when the video is published.",
+        "fix": "Give the date of verification and specify who pays (e.g. non-EU/non-resident visitors), or keep the hedge while naming the official Pantheon site as the source."
+      }
+    ],
+    "credits": [
+      "conolan on Pixabay",
+      "kerm126126 on Pixabay",
+      "RafterJr72 on Pixabay",
+      "livesmart on Pixabay",
+      "padrinan on Pixabay",
+      "kurt_BID on Pixabay",
+      "xBriantcx on Pixabay"
+    ],
+    "duration": 61.3,
+    "created": "2026-12-25T17:18:50.436153+00:00",
+    "asset_id": 941801862,
+    "asset_url": "https://github.com/mxbeardsly/blankface/releases/download/review-videos/202612251716-n1-rome-2-famous-stops-i-d-skip-a.mp4",
+    "issue": 65
+  },
+  "202612251719-n2-can-t-reply-instantly-try-a-re": {
+    "id": "202612251719-n2-can-t-reply-instantly-try-a-re",
+    "niche": "n2",
+    "kind": "short",
+    "topic": "'Reply fast to look engaged' is burning you out: the response-window and end-of-day note approach for remote workers",
+    "script": {
+      "title": "Can't Reply Instantly? Try a Response Window (When It Works)",
+      "hook_text": "Are instant replies quietly setting you up for burnout?",
+      "beats": [
+        {
+          "narration": "Often, replying in two minutes teaches people to expect it every time.",
+          "visual": "person typing laptop home"
+        },
+        {
+          "narration": "Answering instantly can backfire in roles without a speed requirement. Here's a script to try instead.",
+          "visual": "chat notifications phone"
+        },
+        {
+          "narration": "Tell your team once: \"I check messages at ten, one and four. If it's urgent, call me.\"",
+          "visual": "calendar schedule desk"
+        },
+        {
+          "narration": "Then send an end-of-day note: \"Done: draft. Next: client edits. Blocked: budget numbers.\"",
+          "visual": "writing notes laptop evening"
+        },
+        {
+          "narration": "That shows results, not availability. New role, or a boss who wants instant replies? Ask first. Support jobs often need speed.",
+          "visual": "remote worker video call"
+        },
+        {
+          "narration": "Save this script for the next time you need it, and tell me in the comments which piece of career advice I should cover next.",
+          "visual": "person closing laptop"
+        }
+      ],
+      "description": "Replying instantly feels safe, but it can set an expectation you can't keep up. Here's a response-window script and an end-of-day note you can copy, plus when not to use them. Norms vary by industry, role and boss, so adjust.",
+      "hashtags": [
+        "#remotework",
+        "#careeradvice",
+        "#workplacecommunication",
+        "#burnout",
+        "#sayitbetteratwork"
+      ],
+      "pinned_comment": "Which would you try first: the response window or the end-of-day note? And tell me what your boss expects for reply times.",
+      "resources": [],
+      "destination": "",
+      "claims": [
+        "Many support roles set response-time targets."
+      ]
+    },
+    "check_notes": [
+      {
+        "text": "Are instant replies quietly setting you up for burnout?",
+        "issue": "The hook presents burnout as a likely result of instant replies without evidence. It is a speculative causal claim stated as if it were established.",
+        "fix": "Soften to a question about experience, e.g., \"Do instant replies ever leave you feeling stuck on messages all day?\""
+      },
+      {
+        "text": "Often, replying in two minutes teaches people to expect it every time.",
+        "issue": "Unsourced generalization presented as a fact about how colleagues behave. No study or source supports the word \"often.\"",
+        "fix": "Frame it as the creator's experience or a common pattern, e.g., \"In many jobs, a fast reply can quietly become the expectation.\""
+      },
+      {
+        "text": "Support jobs often need speed.",
+        "issue": "Unsourced generalization. Response-time needs vary widely across support roles, and the claim is stated without qualification.",
+        "fix": "Say \"Some support roles have response-time targets, so check your own team's expectations first,\" or add a source."
+      },
+      {
+        "text": "Many support roles set response-time targets.",
+        "issue": "Listed as a claim but there are no resources, so it cannot be verified. The statement is broadly plausible but unsupported as written.",
+        "fix": "Either add a credible source (e.g., a published industry guide on support SLAs) or rephrase as general experience: \"Many support teams track response-time targets.\""
+      },
+      {
+        "text": "Tell your team once: \"I check messages at ten, one and four. If it's urgent, call me.\"",
+        "issue": "Advice to set a response schedule may conflict with employer policy or an on-call/urgent-response requirement, especially in roles with customer or safety obligations. The script does not tell viewers to confirm this first.",
+        "fix": "Add a caveat before the script: \"Check your company's policy or ask your manager before changing reply expectations.\""
+      }
+    ],
+    "credits": [
+      "jamescheney82 on Pixabay",
+      "SamuelFJohanns on Pixabay",
+      "KIMDAEJEUNG on Pixabay",
+      "klimkin on Pixabay",
+      "bellergy on Pixabay",
+      "AlexKopeykin on Pixabay"
+    ],
+    "duration": 41.7,
+    "created": "2026-12-25T17:20:53.888561+00:00",
+    "asset_id": 941810996,
+    "asset_url": "https://github.com/mxbeardsly/blankface/releases/download/review-videos/202612251719-n2-can-t-reply-instantly-try-a-re.mp4",
+    "issue": 66
   }
 }
