@@ -849,5 +849,112 @@
     "asset_id": 941810996,
     "asset_url": "https://github.com/mxbeardsly/blankface/releases/download/review-videos/202612251719-n2-can-t-reply-instantly-try-a-re.mp4",
     "issue": 66
+  },
+  "202612261630-n1-48-hours-in-montreal-on-a-budg": {
+    "id": "202612261630-n1-48-hours-in-montreal-on-a-budg",
+    "niche": "n1",
+    "kind": "short",
+    "topic": "48 hours in Montreal on a modest budget: Jean-Talon Market for lunch, a bagel stop, the Mount Royal walk, Old Montreal early before the tour groups, and the Metro instead of taxis, with walking times and a 'we left out' list",
+    "script": {
+      "title": "48 Hours in Montreal on a Budget, Without a Single Taxi",
+      "hook_text": "Montreal, 48 hours, no taxis",
+      "beats": [
+        {
+          "narration": "48 hours in Montreal, modest budget: skip the taxis.",
+          "visual": "Montreal skyline aerial"
+        },
+        {
+          "narration": "Transit does the work. The STM day pass usually pays off after about three rides. Check stm.info for current fares.",
+          "visual": "subway train arriving platform"
+        },
+        {
+          "narration": "Old Montreal by 8 a.m. Metro to Place-d'Armes. Cost: an early alarm.",
+          "visual": "empty cobblestone street morning"
+        },
+        {
+          "narration": "Skip lunch there. Convenient is what you'd pay for. Take the orange line to Jean-Talon Market instead. Cost: noon queues.",
+          "visual": "farmers market food stalls"
+        },
+        {
+          "narration": "Bagels at St-Viateur or Fairmount, roughly 25 to 40 minutes' walk away, or a short transit hop. Cost: your feet.",
+          "visual": "fresh bagels baker oven"
+        },
+        {
+          "narration": "Day two, Mount Royal via the Peel Street route. Roughly 30 to 45 minutes to the lookout, depending on pace. Rain or bad knees? Do it another day, or skip.",
+          "visual": "hikers forest city park"
+        },
+        {
+          "narration": "Left out: Biodome, Olympic Tower. Good, but not at this budget. Tell me your city and your constraint in the comments, and I'll build the plan in a future video.",
+          "visual": "person writing map notes cafe"
+        }
+      ],
+      "description": "A 48-hour Montreal plan built around a modest budget: transit instead of taxis, an early start in Old Montreal, lunch at Jean-Talon Market, bagels in Mile End and a Mount Royal walk. Walking times are approximate, and fares and hours can change, so check before you go.",
+      "hashtags": [
+        "#Montreal",
+        "#BudgetTravel",
+        "#CityBreak",
+        "#TravelTips",
+        "#Shorts"
+      ],
+      "pinned_comment": "Tell me your city and your constraint (budget, kids, mobility, rain) and I'll build the plan in a future video. Walking times here are estimates and STM fares change, so check stm.info.",
+      "resources": [
+        "https://www.stm.info (STM fares and routes)",
+        "https://www.marchespublics-mtl.com (Jean-Talon Market)",
+        "https://www.stviateurbagel.com (St-Viateur Bagel)",
+        "https://www.fairmountbagel.com (Fairmount Bagel)",
+        "https://www.lemontroyal.qc.ca (Mount Royal Park)"
+      ],
+      "destination": "Montreal",
+      "claims": [
+        "Place-d'Armes Metro station is on the orange line and is the station for Old Montreal",
+        "Jean-Talon Market is served by the orange line at Jean-Talon station",
+        "St-Viateur and Fairmount are well-known bagel bakeries in Montreal's Mile End area",
+        "The bagel shops are roughly 25 to 40 minutes' walk from Jean-Talon Market (approximate; verify on a map)",
+        "Mount Royal can be climbed on foot via the Peel Street route to the lookout in roughly 30 to 45 minutes, depending on pace",
+        "The STM day pass usually pays off after about three rides at current fares (check stm.info)",
+        "The Biodome and Olympic Tower are Montreal attractions in the Olympic Park area"
+      ]
+    },
+    "check_notes": [
+      {
+        "text": "The bagel shops are roughly 25 to 40 minutes' walk from Jean-Talon Market (approximate; verify on a map)",
+        "issue": "The walking estimate is probably too low for St-Viateur, which is several kilometres from Jean-Talon Market. A 25 to 40 minute walk understates the distance, and the script gives no transit route for the 'short transit hop' it mentions.",
+        "fix": "Verify with a map before publishing. State the distance and a specific transit option (e.g., bus or metro connection and approximate ride time), or say 'roughly 45 minutes or more on foot' if the map supports it."
+      },
+      {
+        "text": "Bagels at St-Viateur or Fairmount, roughly 25 to 40 minutes' walk away, or a short transit hop.",
+        "issue": "The beat gives a walking time but no clear transit instruction, so a viewer cannot tell which option to take. Mixing two options without specifics is vague for a budget itinerary.",
+        "fix": "Name one recommended route and its approximate duration, and note that the bakeries are in Mile End."
+      },
+      {
+        "text": "The STM day pass usually pays off after about three rides at current fares (check stm.info).",
+        "issue": "The break-even figure depends on current STM fares, which are not verified here and change over time. Stated as a general fact, it may be out of date or wrong.",
+        "fix": "Either remove the specific number or phrase it as 'at the fares listed on stm.info, the day pass often pays off after a few rides' and add a dated disclaimer."
+      },
+      {
+        "text": "\"#Shorts\" hashtag and short-form framing for a 48-hour, seven-beat itinerary",
+        "issue": "A full 48-hour plan with multiple stops and walking routes is unlikely to fit the typical Shorts format. The hashtag may mismatch the actual video length and format.",
+        "fix": "Confirm the final runtime. If it exceeds the Shorts limit, remove #Shorts and use a standard long-form tag set."
+      },
+      {
+        "text": "Mount Royal can be climbed on foot via the Peel Street route to the lookout in roughly 30 to 45 minutes, depending on pace",
+        "issue": "The walking time is an estimate and does not name the specific lookout. Viewers may assume a different viewpoint or a different starting point.",
+        "fix": "Name the lookout (e.g., Kondiaronk Belvedere) and confirm the duration against a map or park information before publishing."
+      }
+    ],
+    "credits": [
+      "Life-Of-Vids on Pixabay",
+      "wheelerc on Pixabay",
+      "Matthias_Groeneveld on Pixabay",
+      "Natures_Embrace on Pixabay",
+      "XiaosKitchen on Pixabay",
+      "Matthias_Groeneveld on Pixabay",
+      "Dx21 on Pixabay"
+    ],
+    "duration": 60.0,
+    "created": "2026-12-26T16:32:20.040073+00:00",
+    "asset_id": 947448266,
+    "asset_url": "https://github.com/mxbeardsly/blankface/releases/download/review-videos/202612261630-n1-48-hours-in-montreal-on-a-budg.mp4",
+    "issue": 67
   }
 }

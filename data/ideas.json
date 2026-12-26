@@ -1,22 +1,72 @@
 {
   "n2": [
     {
-      "topic": "What happens if you go blank mid-interview, and the exact lines to buy yourself 10 seconds without panicking",
-      "format": "What Happens If You...",
-      "why_it_hooks": "Going blank is a shared fear that most interview content skips. A realistic look at how interviewers usually perceive a pause, plus scripts like 'Let me think about the best example', gives immediate reassurance and usable phrases."
-    },
-    {
       "topic": "What happens if you send your manager a short weekly wins note, and the 4-line template that doesn't sound like bragging",
       "format": "What Happens If You...",
       "why_it_hooks": "Getting credit is a common frustration, and this is a low-risk habit that viewers can start this week. Outcomes range from being ignored to being cited in reviews, with a template that stays factual and brief."
+    },
+    {
+      "topic": "'Send a thank-you email within 24 hours' is mostly right, but most people write the wrong one: a three-line version that adds something the interviewer can forward",
+      "format": "Bad Advice, Better Script",
+      "why_it_hooks": "Verdict is 'tweak', not bin. Most viewers already send thank-yous and nobody has told them what the email is for. The forwardable detail is a concrete, new idea they can use tonight."
+    },
+    {
+      "topic": "Rewrite It Live: the Slack message that says 'Hey, got a minute?' and then nothing",
+      "format": "Rewrite It Live",
+      "why_it_hooks": "Almost everyone has sent or received this message and felt the dread. The fix is a single-message structure that lets the other person answer async, shown line by line."
+    },
+    {
+      "topic": "What happens if you ask for a raise without a competing offer, and the 4-part script for the conversation",
+      "format": "What Happens If You...",
+      "why_it_hooks": "People assume you need a rival offer to get leverage. The video gives realistic best, worst and likely outcomes plus wording based on evidence of impact, which is a fear-driven search topic."
+    },
+    {
+      "topic": "'Keep your resume to one page' is true for some people and wrong for others: how to decide at 3, 8 and 15 years in",
+      "format": "Bad Advice, Better Script",
+      "why_it_hooks": "It challenges a rule everyone repeats with a clear 'tweak' verdict and a decision rule by experience level. Viewers can apply it to their own resume right away."
+    },
+    {
+      "topic": "Rewrite It Live: the apology-stuffed email ('Sorry to bother you, just wanted to...') turned into a confident version that is still polite",
+      "format": "Rewrite It Live",
+      "why_it_hooks": "Over-apologising is a common habit with a visible before/after. It separates real politeness from filler, and each deleted phrase gets its own reasoning."
+    },
+    {
+      "topic": "What happens if you say 'I need to check my capacity' instead of yes when your manager adds a new task",
+      "format": "What Happens If You...",
+      "why_it_hooks": "It gives a specific, low-risk alternative to both 'yes' and a flat 'no'. It includes the likely manager responses and a follow-up line that asks which priority should move."
+    },
+    {
+      "topic": "'Always have questions ready at the end of the interview' is right, but these 5 questions quietly hurt you, and here are 5 better ones",
+      "format": "Bad Advice, Better Script",
+      "why_it_hooks": "The advice is universal, so the surprise is that some standard questions backfire (for example, ones answered on the careers page). Each swap comes with exact wording."
+    },
+    {
+      "topic": "What happens if you reply 'Can I get back to you by Thursday?' to a job offer",
+      "format": "What Happens If You...",
+      "why_it_hooks": "It answers a common fear: will asking for time make the employer withdraw? It covers realistic outcomes, reasonable timeframes and the script, and builds on the offer-negotiation topic that has already drawn viewers."
+    },
+    {
+      "topic": "Rewrite It Live: a status update that buries the point, rewritten so your boss can skim it in 10 seconds",
+      "format": "Rewrite It Live",
+      "why_it_hooks": "Status updates are universal and rarely taught. Viewers see a before/after using a status/risk/ask structure they can copy into their next update."
+    },
+    {
+      "topic": "'Be visible by working longer hours online' is bad remote advice: three low-effort habits that make your work noticed without a green dot",
+      "format": "Bad Advice, Better Script",
+      "why_it_hooks": "It targets the fear of looking disengaged while remote. The bin verdict is clear, and the replacements are scripts for a weekly update, a done-note and a short availability message."
+    },
+    {
+      "topic": "What happens if you correct someone who took credit for your idea in a meeting, with a 2-sentence in-the-moment line and a private follow-up",
+      "format": "What Happens If You...",
+      "why_it_hooks": "It's a high-emotion situation people don't know how to handle. The best, worst and likely outcomes make the risk feel manageable, and the scripts cover both public and private responses."
+    },
+    {
+      "topic": "Rewrite It Live: a LinkedIn 'About' section that reads like a cover letter, turned into one a recruiter actually skims",
+      "format": "Rewrite It Live",
+      "why_it_hooks": "Most 'About' sections are ignored or too long. A line-by-line rewrite shows what to cut and what to lead with in the first two lines, which is all that shows before 'see more'."
     }
   ],
   "n1": [
-    {
-      "topic": "48 hours in Montreal on a modest budget: Jean-Talon Market for lunch, a bagel stop, the Mount Royal walk, Old Montreal early before the tour groups, and the Metro instead of taxis, with walking times and a 'we left out' list",
-      "format": "Hours in Place, One Constraint",
-      "why_it_hooks": "A real budget cap in a city people assume is expensive. The stop-by-stop schedule and the explicit skip list make it a plan viewers can copy."
-    },
     {
       "topic": "Skip It / Swap It: New Orleans. Bourbon Street after dark, the Café du Monde queue, a big-group ghost tour and a swamp tour. Swaps include Frenchmen Street for live music, the St. Charles streetcar, and Magazine Street",
       "format": "Skip It / Swap It",
