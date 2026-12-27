@@ -250,5 +250,23 @@
     "title": "Your Status Update Is Hiding the Decision You Need",
     "at": "2026-12-26T22:13:19.162162+00:00",
     "status": "expired"
+  },
+  {
+    "id": "202612221736-n1-72-slow-hours-in-quebec-city-w",
+    "niche": "n1",
+    "kind": "short",
+    "topic": "72 hours in Quebec City at a slow pace: Old Quebec on foot, the funicular, Dufferin Terrace, the free Plains of Abraham, and a long day with nothing scheduled. Includes a hill-and-stairs warning and a 'we deliberately left out' list.",
+    "title": "72 Slow Hours in Quebec City: What to Do, and What to Skip",
+    "at": "2026-12-27T22:33:21.455676+00:00",
+    "status": "expired"
+  },
+  {
+    "id": "202612221738-n2-when-never-say-no-to-your-boss",
+    "niche": "n2",
+    "kind": "short",
+    "topic": "'Never say no to your manager' vs. the trade-off script: 'Yes, and here's what moves to make room'",
+    "title": "When 'Never Say No to Your Boss' Backfires (Script Inside)",
+    "at": "2026-12-27T22:33:25.609183+00:00",
+    "status": "expired"
   }
 ]
