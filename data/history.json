@@ -268,5 +268,13 @@
     "title": "When 'Never Say No to Your Boss' Backfires (Script Inside)",
     "at": "2026-12-27T22:33:25.609183+00:00",
     "status": "expired"
+  },
+  {
+    "niche": "n2",
+    "topic": "'Send a thank-you email within 24 hours' is mostly right, but most people write the wrong one: a three-line version that adds something the interviewer can forward",
+    "title": "'Send a thank-you email within 24 hours' is mostly right, but most people write the wrong one: a three-line version that adds something the interviewer can forward",
+    "status": "checker_rejected",
+    "reason": "Expecting ',' delimiter: line 1 column 3838 (char 3837)",
+    "at": "2026-12-28T20:20:01.452347+00:00"
   }
 ]
